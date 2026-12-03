@@ -56,7 +56,7 @@ add_action(
 	'wp_enqueue_scripts',
 	function () {
 		$v = KUPE_VERSION;
-		wp_enqueue_style( 'kupe-fonts', 'https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=DM+Mono:wght@400;500&display=swap', array(), null );
+		wp_enqueue_style( 'kupe-fonts', KUPE_URI . '/assets/css/fonts.css', array(), KUPE_VERSION ); // self-hosted: no third-party connection
 		wp_enqueue_style( 'kupe-site', kupe_asset( 'css/site.css' ), array(), $v );
 		wp_enqueue_style( 'kupe-store', kupe_asset( 'css/store.css' ), array( 'kupe-site' ), $v );
 
@@ -79,19 +79,6 @@ add_action(
 	20
 );
 
-// Fonts: let the browser connect to Google Fonts early.
-add_filter(
-	'wp_resource_hints',
-	function ( $urls, $type ) {
-		if ( 'preconnect' === $type ) {
-			$urls[] = 'https://fonts.googleapis.com';
-			$urls[] = array( 'href' => 'https://fonts.gstatic.com', 'crossorigin' );
-		}
-		return $urls;
-	},
-	10,
-	2
-);
 
 // WooCommerce's own front-end CSS is replaced by assets/css/store.css. Layout CSS is kept on the checkout, cart and account pages.
 add_filter(

@@ -10,9 +10,7 @@
   <meta property="og:description" content="SA’s No.1 grip sock, skins and performance gear. Free SA shipping over R799.">
   <meta property="og:image" content="https://kupeactive.com/wp-content/uploads/2024/12/Our-Stockists-Kupe-Active.webp">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/fonts.css">
   <link rel="stylesheet" href="assets/css/site.css">
   <script>try{var f=JSON.parse(localStorage.getItem('kupe.fire'));if(f&&f.accent){var s=document.documentElement.style;s.setProperty('--fire',f.accent);s.setProperty('--tint',f.tint)}}catch(e){}</script>
   <script src="assets/js/data.js" defer></script>
@@ -28,6 +26,8 @@
          To change the photo, replace assets/img/hero-padel.jpg (phones and tablets) and hero-padel-wide.jpg (desktop: the same photo with the court continued to the left). -->
     <section class="hero hero--photo" aria-labelledby="hero-h">
       <picture>
+        <source media="(min-width: 1024px)" type="image/webp" srcset="assets/img/hero-padel-wide-1600.webp 1600w, assets/img/hero-padel-wide-2581.webp 2581w" sizes="100vw" width="2581" height="1333">
+        <source type="image/webp" srcset="assets/img/hero-padel-640.webp 640w, assets/img/hero-padel-960.webp 960w, assets/img/hero-padel-1280.webp 1280w, assets/img/hero-padel-2000.webp 2000w" sizes="100vw" width="2000" height="1333">
         <source media="(min-width: 1024px)" srcset="assets/img/hero-padel-wide.jpg" width="2581" height="1333">
         <img class="hero__bg" src="assets/img/hero-padel.jpg" alt="Padel player in a pink Kupe Active visor and Kupe grip socks stretching on a blue court" width="2000" height="1333" fetchpriority="high">
       </picture>

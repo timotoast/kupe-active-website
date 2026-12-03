@@ -99,7 +99,7 @@
       fit: 'One size fits most (UK4–UK12)', sign: 'Minimal look. Maximum grip. All action.',
       variants: [
         { c: 'white', img: '2024/03/Ankle-Grip-Socks-White-3.webp', gal: ['2024/03/Ankle-Grip-Socks-White-1.webp', '2024/03/Ankle-Grip-Socks-White-2.webp'] },
-        { c: 'black', img: '2025/12/DSC08517-1-1024x1024.png', gal: ['2025/12/DSC08530-1-1024x1024.png', '2025/12/DSC08518-1-1024x1024.png'] }
+        { c: 'black', img: '2025/12/DSC08517-1-1024x1024.webp', gal: ['2025/12/DSC08530-1-1024x1024.webp', '2025/12/DSC08518-1-1024x1024.webp'] }
       ]
     },
     {
@@ -150,7 +150,7 @@
       features: ['Performance-fit ¾ length design', 'Flexible stretch fabric for total freedom', 'Moisture-wicking for cool, dry comfort', 'Shields skin from harsh elements'],
       fit: 'Junior 5–6 to 13–15, adult S–L', sign: 'Built to perform. Made to last.',
       sizes: ['5-6', '7-9', '10-12', '13-15', 'S', 'M', 'L'], kidsSizes: ['5-6', '7-9'],
-      variants: [{ c: 'black', img: '2023/09/34-Tights.webp' }, { c: 'grey', img: '2026/02/3-quarters-grey-front.png' }]
+      variants: [{ c: 'black', img: '2023/09/34-Tights.webp' }, { c: 'grey', img: '2026/02/3-quarters-grey-front.webp' }]
     },
     {
       id: 'long-skins', cat: 'skins', name: 'Long Skins', kicker: 'Full-length coverage', price: 495, kidsPrice: 450,
@@ -160,7 +160,7 @@
       sizes: ['5-6', '7-9', '10-12', '13-15', 'XS', 'S', 'M', 'L', 'XL'], kidsSizes: ['5-6', '7-9'],
       variants: [
         { c: 'black', img: '2023/09/Long-Tights-1.webp' }, { c: 'grey', img: '2023/09/Long-Tights-2.webp' },
-        { c: 'blue', img: '2026/02/longs-blue-front.png' }, { c: 'red', img: '2023/09/Long-Tights-4.webp' },
+        { c: 'blue', img: '2026/02/longs-blue-front.webp' }, { c: 'red', img: '2023/09/Long-Tights-4.webp' },
         { c: 'white', img: '2023/09/Long-Tights-5.webp' }, { c: 'navy', img: '2023/09/Long-Tights-3.webp', out: true }
       ]
     },
@@ -188,8 +188,8 @@
       features: ['Ultra-absorbent fabric dries you off fast', 'Quick-dry technology for that fresh-towel feeling', 'Lightweight and durable for daily training or travel', 'Elastic band for compact, easy carry', 'Soft on skin, tough enough for repeated use'],
       fit: 'One size', sign: 'Ideal for any activity.',
       variants: [
-        { c: 'black', img: '2026/02/sweat-towel-black-flow-1024x1024.png', gal: ['2026/02/Sweat-towel-black-front-1024x1024.png'] },
-        { c: 'pink', img: '2026/02/sweat-towel-pink-flow-1024x1024.png' }
+        { c: 'black', img: '2026/02/sweat-towel-black-flow-1024x1024.webp', gal: ['2026/02/Sweat-towel-black-front-1024x1024.webp'] },
+        { c: 'pink', img: '2026/02/sweat-towel-pink-flow-1024x1024.webp' }
       ]
     },
 
@@ -233,8 +233,8 @@
       features: ['1 × Long Sleeve Skins', '1 × Short Skins', '1 × pair of calf grip socks', 'All three in your chosen colour'],
       fit: 'Choose a size for the top and the shorts', sign: 'Head to toe. One colour.',
       variants: [
-        { c: 'navy', img: '2026/10/Navy-Full-set-combo-768x768.png' }, { c: 'pink', img: '2026/10/Pink-Full-set-combo-768x768.png' },
-        { c: 'light-blue', img: '2026/10/Light-Blue-Full-set-combo-768x768.png' }, { c: 'maroon', img: '2025/04/maroon-combo-latest-768x768.png' }
+        { c: 'navy', img: '2026/10/Navy-Full-set-combo-768x768.webp' }, { c: 'pink', img: '2026/10/Pink-Full-set-combo-768x768.webp' },
+        { c: 'light-blue', img: '2026/10/Light-Blue-Full-set-combo-768x768.webp' }, { c: 'maroon', img: '2025/04/maroon-combo-latest-768x768.webp' }
       ],
       selects: [
         { id: 'top-size', label: 'Top size', values: ['5-6', '7-9', '10-12', 'XS', 'S', 'M', 'L', 'XL', 'XXL'] },
@@ -246,7 +246,7 @@
       blurb: 'Three pairs of the low-cut secret grip sock — hidden below the shoe line, locked in on every step.',
       features: ['3 pairs of secret grip socks', 'One colour per combo', 'One size fits most (UK4–UK12)'],
       fit: 'One size fits most (UK4–UK12)', sign: 'Low-key look. High-impact performance.',
-      variants: [{ c: 'black', img: '2025/10/11-768x768.png' }, { c: 'white', img: '2025/10/10-768x768.png' }]
+      variants: [{ c: 'black', img: '2025/10/11-768x768.webp' }, { c: 'white', img: '2025/10/10-768x768.webp' }]
     }
   ];
 

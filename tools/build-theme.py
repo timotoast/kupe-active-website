@@ -138,7 +138,7 @@ def copy_assets():
     shutil.copy(PROTO / "assets/css/site.css", a / "css/site.css")
     shutil.copy(PROTO / "assets/js/stockists.js", a / "js/stockists.js")
     shutil.copy(PROTO / "assets/favicon.svg", a / "favicon.svg")
-    for f in ["hero-padel.jpg", "hero-padel-wide.jpg", "story-jason-rowen.webp", "size-guide.webp"]:
+    for f in ["hero-padel.jpg", "hero-padel-wide.jpg", "hero-padel-640.webp", "hero-padel-960.webp", "hero-padel-1280.webp", "hero-padel-2000.webp", "hero-padel-wide-1600.webp", "hero-padel-wide-2581.webp", "story-jason-rowen.webp", "size-guide.webp"]:
         shutil.copy(PROTO / "assets/img" / f, a / "img" / f)
     (a / "img/2024/12").mkdir(parents=True, exist_ok=True)
     shutil.copy(PROTO / "assets/img/2024/12/Our-Stockists-Kupe-Active.webp", a / "img/2024/12/Our-Stockists-Kupe-Active.webp")

@@ -30,6 +30,8 @@ $kupe_arrow_ur = kupe_icon( 'arrowUR' );
 
 	<section class="hero hero--photo" aria-labelledby="hero-h">
 		<picture>
+			<source media="(min-width: 1024px)" type="image/webp" srcset="<?php echo esc_url( kupe_asset( 'img/hero-padel-wide-1600.webp' ) ); ?> 1600w, <?php echo esc_url( kupe_asset( 'img/hero-padel-wide-2581.webp' ) ); ?> 2581w" sizes="100vw" width="2581" height="1333">
+			<source type="image/webp" srcset="<?php echo esc_url( kupe_asset( 'img/hero-padel-640.webp' ) ); ?> 640w, <?php echo esc_url( kupe_asset( 'img/hero-padel-960.webp' ) ); ?> 960w, <?php echo esc_url( kupe_asset( 'img/hero-padel-1280.webp' ) ); ?> 1280w, <?php echo esc_url( kupe_asset( 'img/hero-padel-2000.webp' ) ); ?> 2000w" sizes="100vw" width="2000" height="1333">
 			<source media="(min-width: 1024px)" srcset="<?php echo esc_url( kupe_asset( 'img/hero-padel-wide.jpg' ) ); ?>" width="2581" height="1333">
 			<img class="hero__bg" src="<?php echo esc_url( kupe_asset( 'img/hero-padel.jpg' ) ); ?>" alt="Padel player in a pink Kupe Active visor and Kupe grip socks stretching on a blue court" width="2000" height="1333" fetchpriority="high">
 		</picture>

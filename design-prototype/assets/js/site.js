@@ -663,7 +663,12 @@
     /* on sale: bestsellers */
     const eyebrow = $('[data-sale-eyebrow]'); const title = $('[data-sale-title]');
     if (!promo) { if (eyebrow) eyebrow.textContent = 'Bestsellers'; if (title) title.textContent = 'Most-loved gear'; }
-    else if (title) title.textContent = `${K.promo.pct}% off bestsellers`;
+    else {
+      if (eyebrow) eyebrow.textContent = K.promo.label;
+      if (title) title.textContent = `${K.promo.pct}% off bestsellers`;
+      const cta = $('[data-hero-cta]'); if (cta) cta.firstChild.textContent = 'Shop the sale ';
+      const more = $('[data-sale-link]'); if (more) more.firstChild.textContent = 'See everything on sale ';
+    }
     const best = $('[data-bestsellers]');
     if (best) renderCards(best, ['calf-grip-socks', 'long-sleeve-skins', 'short-skins', 'secret-grip-socks', 'anti-sweat-cap', 'quick-dry-sweat-towel', 'knee-grip-socks', 'three-quarter-skins'].map(product), 'black', true);
 

@@ -137,6 +137,7 @@
       </ul>
     </nav>
     <div class="header-tools">
+      <button class="icon-btn" type="button" data-open="search" aria-label="Search products">${icon('search')}</button>
       <a class="icon-btn" href="account.html" aria-label="My account"${cur('account.html')}>${icon('user')}</a>
       <button class="icon-btn" type="button" data-open="cart" data-cart-btn aria-label="Open bag">${icon('bag')}<span class="cart-count num" data-count="0" aria-hidden="true">0</span></button>
       <button class="icon-btn burger" type="button" data-open="menu" aria-label="Open menu">${icon('menu')}</button>

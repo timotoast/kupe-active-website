@@ -1,0 +1,1463 @@
+{
+ "colours": {
+  "black": {
+   "name": "Black",
+   "hex": "#151516",
+   "tint": "#D6D5D0",
+   "accent": "#FFFFFF"
+  },
+  "white": {
+   "name": "White",
+   "hex": "#FFFFFF",
+   "tint": "#E7E5DF",
+   "accent": "#FFFFFF"
+  },
+  "grey": {
+   "name": "Grey",
+   "hex": "#8D9299",
+   "tint": "#DCDEE1",
+   "accent": "#C3C7CE"
+  },
+  "navy": {
+   "name": "Navy Blue",
+   "hex": "#1C2B52",
+   "tint": "#CCD4E8",
+   "accent": "#7C9BEA"
+  },
+  "blue": {
+   "name": "Blue",
+   "hex": "#1E5BD6",
+   "tint": "#CFDDF8",
+   "accent": "#5B93FF"
+  },
+  "light-blue": {
+   "name": "Light Blue",
+   "hex": "#7FBDEB",
+   "tint": "#D8EBF9",
+   "accent": "#8ECBFB"
+  },
+  "green": {
+   "name": "Green",
+   "hex": "#1FA14C",
+   "tint": "#CDEBD6",
+   "accent": "#3DD070"
+  },
+  "lime": {
+   "name": "Lime",
+   "hex": "#C8F031",
+   "tint": "#EBF8B5",
+   "accent": "#C8F031"
+  },
+  "yellow": {
+   "name": "Yellow",
+   "hex": "#FFD60A",
+   "tint": "#FFF1AD",
+   "accent": "#FFD60A"
+  },
+  "orange": {
+   "name": "Orange",
+   "hex": "#FF7A1A",
+   "tint": "#FFDCC3",
+   "accent": "#FF8A33"
+  },
+  "red": {
+   "name": "Red",
+   "hex": "#E22B2B",
+   "tint": "#F8CECE",
+   "accent": "#FF5A5A"
+  },
+  "pink": {
+   "name": "Pink",
+   "hex": "#FF4FA3",
+   "tint": "#FFD3E8",
+   "accent": "#FF66B0"
+  },
+  "purple": {
+   "name": "Purple",
+   "hex": "#6C3FA3",
+   "tint": "#DED1EF",
+   "accent": "#B08AF0"
+  },
+  "maroon": {
+   "name": "Maroon",
+   "hex": "#7B1E33",
+   "tint": "#E9CBD3",
+   "accent": "#E0647F"
+  },
+  "pink-white": {
+   "name": "Pink / White",
+   "hex": "#FF4FA3",
+   "hex2": "#FFFFFF",
+   "tint": "#FFD3E8"
+  },
+  "navy-white": {
+   "name": "Navy / White",
+   "hex": "#1C2B52",
+   "hex2": "#FFFFFF",
+   "tint": "#CCD4E8"
+  },
+  "white-black": {
+   "name": "White / Black",
+   "hex": "#FFFFFF",
+   "hex2": "#151516",
+   "tint": "#E7E5DF"
+  },
+  "black-pink": {
+   "name": "Black / Pink",
+   "hex": "#151516",
+   "hex2": "#FF4FA3",
+   "tint": "#E4D4DC"
+  },
+  "black-lime": {
+   "name": "Black / Lime",
+   "hex": "#151516",
+   "hex2": "#C8F031",
+   "tint": "#E3E8CC"
+  },
+  "black-white": {
+   "name": "Black / White",
+   "hex": "#151516",
+   "hex2": "#FFFFFF",
+   "tint": "#D6D5D0"
+  },
+  "multi": {
+   "name": "Your choice",
+   "hex": "#151516",
+   "tint": "#E4E2DC",
+   "multi": true
+  }
+ },
+ "categories": [
+  {
+   "id": "socks",
+   "name": "Grip Socks",
+   "short": "Socks",
+   "nav": "Grip Socks",
+   "blurb": "SA’s No.1 grip sock.",
+   "img": "2024/12/Socks-683x1024.webp"
+  },
+  {
+   "id": "skins",
+   "name": "Skins & Base Layers",
+   "short": "Skins",
+   "nav": "Baselayer / Skins",
+   "blurb": "Fitted, sweat-wicking, UV-protective layers with four-way stretch.",
+   "img": "2024/12/Long-Sleeve-Skins-683x1024.webp"
+  },
+  {
+   "id": "headwear",
+   "name": "Caps & Visors",
+   "short": "Headwear",
+   "nav": "Anti-Sweat Caps",
+   "blurb": "Anti-sweat caps and visors that keep you cool and focused.",
+   "img": "2025/11/7264eb71-b97d-4b78-8d4f-99b7e1382429-690dafc0a09f3-683x1024.webp"
+  },
+  {
+   "id": "towels",
+   "name": "Sweat Towels",
+   "short": "Towels",
+   "nav": "Kupe Dry Sweat Towels",
+   "blurb": "Ultra-absorbent, quick-dry towels that pack down small.",
+   "img": "2025/12/Kupe-Active-Sweat-Towels-1024x585.webp"
+  },
+  {
+   "id": "combos",
+   "name": "Combos",
+   "short": "Combos",
+   "nav": "Sales & Combos",
+   "blurb": "Bundle socks and skins and save more on every piece.",
+   "img": "2024/05/Short-Skins-Home.webp"
+  }
+ ],
+ "products": [
+  {
+   "id": "calf-grip-socks",
+   "cat": "socks",
+   "name": "Calf Grip Socks",
+   "kicker": "SA’s No.1 grip sock",
+   "price": 249,
+   "badge": "Bestseller",
+   "blurb": "Strategically placed rubber grips lock your feet in place — reducing movement, preventing blisters and boosting performance across any sport. From dynamic cuts to explosive sprints, they’re your edge on the pitch, court or gym floor.",
+   "features": [
+    "Calf-length fit for style and support",
+    "Anti-slip rubber grips for max stability",
+    "Compression improves circulation",
+    "Blister-free comfort with every wear",
+    "Trusted by pros, loved by athletes across all sports"
+   ],
+   "fit": "One size fits most (UK4–UK12)",
+   "sign": "Stay locked in. Stay ahead.",
+   "variants": [
+    {
+     "c": "black",
+     "img": "2023/09/Grip-Socks-Black-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Black-1.webp",
+      "2023/09/Grip-Socks-Black-3.webp",
+      "2023/09/Grip-Socks-Black-2.webp",
+      "2023/09/Grip-Socks-Black-5.webp"
+     ]
+    },
+    {
+     "c": "white",
+     "img": "2023/09/Grip-Socks-White-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-White-1.webp",
+      "2023/09/Grip-Socks-White-3.webp",
+      "2023/09/Grip-Socks-White-2.webp",
+      "2023/09/Grip-Socks-White-5.webp"
+     ]
+    },
+    {
+     "c": "grey",
+     "img": "2023/09/Grip-Socks-Grey-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Grey-1.webp",
+      "2023/09/Grip-Socks-Grey-3.webp",
+      "2023/09/Grip-Socks-Grey-2.webp",
+      "2023/09/Grip-Socks-Grey-5.webp"
+     ]
+    },
+    {
+     "c": "navy",
+     "img": "2023/09/Grip-Socks-Navy-Blue-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Navy-Blue-1.webp",
+      "2023/09/Grip-Socks-Navy-Blue-3.webp",
+      "2023/09/Grip-Socks-Navy-Blue-2.webp",
+      "2023/09/Grip-Socks-Navy-Blue-5.webp"
+     ]
+    },
+    {
+     "c": "blue",
+     "img": "2023/09/Grip-Socks-Blue-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Blue-1.webp",
+      "2023/09/Grip-Socks-Blue-3.webp",
+      "2023/09/Grip-Socks-Blue-2.webp",
+      "2023/09/Grip-Socks-Blue-5.webp"
+     ]
+    },
+    {
+     "c": "light-blue",
+     "img": "2023/09/Grip-Socks-Light-Blue-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Light-Blue-1.webp",
+      "2023/09/Grip-Socks-Light-Blue-3.webp",
+      "2023/09/Grip-Socks-Light-Blue-2.webp",
+      "2023/09/Grip-Socks-Light-Blue-5.webp"
+     ]
+    },
+    {
+     "c": "green",
+     "img": "2023/09/Grip-Socks-Green-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Green-1.webp",
+      "2023/09/Grip-Socks-Green-3.webp",
+      "2023/09/Grip-Socks-Green-2.webp",
+      "2023/09/Grip-Socks-Green-5.webp"
+     ]
+    },
+    {
+     "c": "lime",
+     "img": "2023/09/Grip-Socks-Bright-Green-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Bright-Green-1.webp",
+      "2023/09/Grip-Socks-Bright-Green-3.webp",
+      "2023/09/Grip-Socks-Bright-Green-2.webp",
+      "2023/09/Grip-Socks-Bright-Green-5.webp"
+     ]
+    },
+    {
+     "c": "yellow",
+     "img": "2023/09/Grip-Socks-Yellow-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Yellow-1.webp",
+      "2023/09/Grip-Socks-Yellow-3.webp",
+      "2023/09/Grip-Socks-Yellow-2.webp",
+      "2023/09/Grip-Socks-Yellow-5.webp"
+     ]
+    },
+    {
+     "c": "orange",
+     "img": "2023/09/Grip-Socks-Orange-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Orange-1.webp",
+      "2023/09/Grip-Socks-Orange-3.webp",
+      "2023/09/Grip-Socks-Orange-2.webp",
+      "2023/09/Grip-Socks-Orange-5.webp"
+     ]
+    },
+    {
+     "c": "red",
+     "img": "2023/09/Grip-Socks-Red-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Red-1.webp",
+      "2023/09/Grip-Socks-Red-3.webp",
+      "2023/09/Grip-Socks-Red-2.webp",
+      "2023/09/Grip-Socks-Red-5.webp"
+     ]
+    },
+    {
+     "c": "pink",
+     "img": "2023/09/Grip-Socks-Pink-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Pink-1.webp",
+      "2023/09/Grip-Socks-Pink-3.webp",
+      "2023/09/Grip-Socks-Pink-2.webp",
+      "2023/09/Grip-Socks-Pink-5.webp"
+     ]
+    },
+    {
+     "c": "purple",
+     "img": "2023/09/Grip-Socks-Purple-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Purple-1.webp",
+      "2023/09/Grip-Socks-Purple-3.webp",
+      "2023/09/Grip-Socks-Purple-2.webp",
+      "2023/09/Grip-Socks-Purple-5.webp"
+     ]
+    },
+    {
+     "c": "maroon",
+     "img": "2023/09/Grip-Socks-Maroon-4.webp",
+     "gal": [
+      "2023/09/Grip-Socks-Maroon-1.webp",
+      "2023/09/Grip-Socks-Maroon-3.webp",
+      "2023/09/Grip-Socks-Maroon-2.webp",
+      "2023/09/Grip-Socks-Maroon-5.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ankle-grip-socks",
+   "cat": "socks",
+   "name": "Ankle Grip Socks",
+   "kicker": "Low profile, full grip",
+   "price": 249,
+   "blurb": "Built for speed, agility and all-day comfort. Low-profile ankle coverage and strategically placed rubber grips keep your feet secure — no slipping, no blisters, just pure performance.",
+   "features": [
+    "Sleek ankle-length fit",
+    "Anti-slip rubber grips for max control",
+    "Compression improves circulation",
+    "Blister-free comfort all day long",
+    "Trusted by athletes across every sport"
+   ],
+   "fit": "One size fits most (UK4–UK12)",
+   "sign": "Minimal look. Maximum grip. All action.",
+   "variants": [
+    {
+     "c": "white",
+     "img": "2024/03/Ankle-Grip-Socks-White-3.webp",
+     "gal": [
+      "2024/03/Ankle-Grip-Socks-White-1.webp",
+      "2024/03/Ankle-Grip-Socks-White-2.webp"
+     ]
+    },
+    {
+     "c": "black",
+     "img": "2025/12/DSC08517-1-1024x1024.png",
+     "gal": [
+      "2025/12/DSC08530-1-1024x1024.png",
+      "2025/12/DSC08518-1-1024x1024.png"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "secret-grip-socks",
+   "cat": "socks",
+   "name": "Secret Grip Socks",
+   "kicker": "Hidden below the shoe line",
+   "price": 249,
+   "blurb": "Designed to stay hidden just above your shoe line, these anti-slip socks use strategically placed rubber grips to stop sliding and eliminate blisters — all while delivering all-day comfort.",
+   "features": [
+    "Low cut for discreet wear",
+    "Compression improves circulation",
+    "Anti-slip rubber grips prevent unwanted movement",
+    "Blister-free comfort and breathability",
+    "Trusted by athletes across every level"
+   ],
+   "fit": "One size fits most (UK4–UK12)",
+   "sign": "Low-key look. High-impact performance.",
+   "variants": [
+    {
+     "c": "black",
+     "img": "2024/05/Black-Secret-Instep-1024x1024.webp",
+     "gal": [
+      "2024/05/Black-Secret-Undergrip.webp",
+      "2024/05/Black-Secret-Side.webp",
+      "2024/05/Black-Secret-Raised-Grip.webp",
+      "2024/05/Black-Secret-Front.webp"
+     ]
+    },
+    {
+     "c": "lime",
+     "img": "2024/05/Lime-Secret-Instep-1024x1024.webp",
+     "gal": [
+      "2024/05/Lime-Secret-Undergrip.webp",
+      "2024/05/Lime-Secret-Side.webp",
+      "2024/05/Lime-Secret-Raised-Grip.webp",
+      "2024/05/Lime-Secret-Front.webp"
+     ]
+    },
+    {
+     "c": "orange",
+     "img": "2024/05/Orange-Secret-Instep-1024x1024.webp",
+     "gal": [
+      "2024/05/Orange-Secret-Undergrip.webp",
+      "2024/05/Orange-Secret-Side.webp",
+      "2024/05/Orange-Secret-Raised-Grip.webp",
+      "2024/05/Orange-Secret-Front.webp"
+     ]
+    },
+    {
+     "c": "pink",
+     "img": "2024/05/Pink-Secret-Instep-1024x1024.webp",
+     "gal": [
+      "2024/05/Pink-Secret-Undergrip.webp",
+      "2024/05/Pink-Secret-Side.webp",
+      "2024/05/Pink-Secret-Raised-Grip.webp",
+      "2024/05/Pink-Secret-Front.webp"
+     ]
+    },
+    {
+     "c": "white",
+     "img": "2024/03/Secret-Grip-Socks-White-2.webp",
+     "gal": [
+      "2024/03/Secret-Grip-Socks-White-1.webp",
+      "2024/03/Secret-Grip-Socks-White-3.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "knee-grip-socks",
+   "cat": "socks",
+   "name": "Knee Grip Socks",
+   "kicker": "Full coverage, full control",
+   "price": 299,
+   "blurb": "A knee-length cut and targeted rubber grips lock your feet in place — no slipping, no blisters, just power and precision on every play.",
+   "features": [
+    "Knee-length fit for full coverage and support",
+    "Compression improves circulation",
+    "Anti-slip rubber grips prevent foot movement",
+    "All-day comfort and blister protection",
+    "Worn and trusted by athletes in high-intensity sports"
+   ],
+   "fit": "One size fits most (UK4–UK12)",
+   "sign": "Stand tall. Stay locked in. Play your best.",
+   "variants": [
+    {
+     "c": "black",
+     "img": "2024/08/Knee-Socks-Black-4.webp",
+     "gal": [
+      "2024/08/Knee-Socks-Black-1.webp",
+      "2024/08/Knee-Socks-Black-2.webp",
+      "2024/08/Knee-Socks-Black-3.webp"
+     ]
+    },
+    {
+     "c": "white",
+     "img": "2024/08/Knee-Socks-White-1.webp",
+     "gal": [
+      "2024/08/Knee-Socks-White-2.webp",
+      "2024/08/Knee-Socks-White-3.webp",
+      "2024/08/Knee-Socks-White-4.webp"
+     ]
+    },
+    {
+     "c": "lime",
+     "img": "2024/08/Knee-Socks-Lime-4.webp",
+     "gal": [
+      "2024/08/Knee-Socks-Lime-1.webp",
+      "2024/08/Knee-Socks-Lime-2.webp",
+      "2024/08/Knee-Socks-Lime-3.webp"
+     ]
+    },
+    {
+     "c": "orange",
+     "img": "2024/08/Knee-Socks-Orange-4.webp",
+     "gal": [
+      "2024/08/Knee-Socks-Orange-1.webp",
+      "2024/08/Knee-Socks-Orange-2.webp",
+      "2024/08/Knee-Socks-Orange-3.webp"
+     ]
+    },
+    {
+     "c": "maroon",
+     "img": "2024/08/Knee-Socks-Maroon-4.webp",
+     "gal": [
+      "2024/08/Knee-Socks-Maroon-1.webp",
+      "2024/08/Knee-Socks-Maroon-2.webp",
+      "2024/08/Knee-Socks-Maroon-3.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kidz-grip-socks",
+   "cat": "socks",
+   "name": "Kidz Grip Socks",
+   "kicker": "Same grip, smaller feet",
+   "price": 199,
+   "tags": [
+    "kidz"
+   ],
+   "blurb": "The same strategically placed rubber grips as the adult sock, sized for young athletes — reducing movement, preventing blisters and boosting confidence in every sport.",
+   "features": [
+    "Calf-length fit for style and support",
+    "Anti-slip rubber grips for max stability",
+    "Compression improves circulation",
+    "Blister-free comfort with every wear"
+   ],
+   "fit": "Kidz sizing",
+   "sign": "Stay locked in. Stay ahead.",
+   "variants": [
+    {
+     "c": "black",
+     "img": "2025/10/Grip-Socks-Kidz-Black-1.webp",
+     "gal": [
+      "2025/10/Grip-Socks-Kidz-Black-2.webp",
+      "2025/10/Grip-Socks-Kidz-Black-3.webp",
+      "2025/10/Grip-Socks-Kidz-Black-4.webp",
+      "2025/10/Grip-Socks-Kidz-Black-5.webp"
+     ]
+    },
+    {
+     "c": "white",
+     "img": "2025/10/Grip-Socks-Kidz-White-1.webp",
+     "gal": [
+      "2025/10/Grip-Socks-Kidz-White-2.webp",
+      "2025/10/Grip-Socks-Kidz-White-3.webp",
+      "2025/10/Grip-Socks-Kidz-White-4.webp",
+      "2025/10/Grip-Socks-Kidz-White-5.webp"
+     ]
+    },
+    {
+     "c": "navy",
+     "img": "2025/10/Grip-Socks-Kidz-Navy-Blue-1.webp",
+     "gal": [
+      "2025/10/Grip-Socks-Kidz-Navy-Blue-2.webp",
+      "2025/10/Grip-Socks-Kidz-Navy-Blue-3.webp",
+      "2025/10/Grip-Socks-Kidz-Navy-Blue-4.webp",
+      "2025/10/Grip-Socks-Kidz-Navy-Blue-5.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "long-sleeve-skins",
+   "cat": "skins",
+   "name": "Long Sleeve Skins",
+   "kicker": "All-weather base layer",
+   "price": 495,
+   "kidsPrice": 450,
+   "blurb": "Built for athletes who demand performance, comfort and protection in every condition. Breathable, moisture-wicking fabric keeps you cool and dry, built-in UV protection shields your skin, and four-way stretch gives total freedom of movement.",
+   "features": [
+    "Fitted, athletic cut",
+    "All-weather comfort",
+    "UV-protective, sweat-wicking fabric",
+    "Full mobility with four-way stretch"
+   ],
+   "fit": "Junior 5–6 and 7–9, adult XXS–XXL",
+   "sign": "Engineered to move. Styled to stand out.",
+   "sizes": [
+    "5-6",
+    "7-9",
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "kidsSizes": [
+    "5-6",
+    "7-9"
+   ],
+   "variants": [
+    {
+     "c": "black",
+     "img": "2023/09/Long-Top-1.webp"
+    },
+    {
+     "c": "white",
+     "img": "2023/09/Long-Top-11.webp"
+    },
+    {
+     "c": "grey",
+     "img": "2023/09/Long-Top-4.webp"
+    },
+    {
+     "c": "navy",
+     "img": "2023/09/Long-Top-7.webp"
+    },
+    {
+     "c": "blue",
+     "img": "2023/09/Long-Top-2.webp"
+    },
+    {
+     "c": "light-blue",
+     "img": "2024/03/Long-Top-4.webp"
+    },
+    {
+     "c": "green",
+     "img": "2023/09/Long-Top-5.webp"
+    },
+    {
+     "c": "lime",
+     "img": "2023/09/Long-Top-3.webp"
+    },
+    {
+     "c": "yellow",
+     "img": "2023/09/Long-Top-12.webp"
+    },
+    {
+     "c": "orange",
+     "img": "2023/09/Long-Top-8.webp"
+    },
+    {
+     "c": "red",
+     "img": "2023/09/Long-Top-10.webp"
+    },
+    {
+     "c": "pink",
+     "img": "2024/03/Long-Top-10.webp"
+    },
+    {
+     "c": "purple",
+     "img": "2023/09/Long-Top-9.webp"
+    },
+    {
+     "c": "maroon",
+     "img": "2023/09/Long-Top-6.webp"
+    }
+   ]
+  },
+  {
+   "id": "short-skins",
+   "cat": "skins",
+   "name": "Short Skins",
+   "kicker": "Move with purpose",
+   "price": 395,
+   "kidsPrice": 350,
+   "blurb": "Designed for athletes who need freedom, flexibility and a clean, fitted look. A slim cut and stretch-enhanced fabric move with you — never against you — while moisture-wicking keeps you dry and focused.",
+   "features": [
+    "Fitted, performance-ready design",
+    "Stretch fabric for total freedom of movement",
+    "Moisture-wicking to keep you dry and fresh",
+    "Shields skin from the elements",
+    "Prevents chafing"
+   ],
+   "fit": "Junior 5–6 and 7–9, adult XXS–XXL",
+   "sign": "Your fit. Your freedom. Your fire.",
+   "sizes": [
+    "5-6",
+    "7-9",
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "kidsSizes": [
+    "5-6",
+    "7-9"
+   ],
+   "variants": [
+    {
+     "c": "black",
+     "img": "2023/09/Short-Skins-3.webp"
+    },
+    {
+     "c": "white",
+     "img": "2023/09/Short-Skins-13.webp"
+    },
+    {
+     "c": "grey",
+     "img": "2023/09/Short-Skins-6.webp"
+    },
+    {
+     "c": "navy",
+     "img": "2023/09/Short-Skins-9.webp"
+    },
+    {
+     "c": "blue",
+     "img": "2023/09/Kupe-Active-Short-Skins-Blue.webp"
+    },
+    {
+     "c": "light-blue",
+     "img": "2023/09/Short-Skins-1.webp"
+    },
+    {
+     "c": "green",
+     "img": "2023/09/Short-Skins-7.webp"
+    },
+    {
+     "c": "lime",
+     "img": "2023/09/Short-Skins-5.webp"
+    },
+    {
+     "c": "yellow",
+     "img": "2023/09/Short-Skins-14.webp"
+    },
+    {
+     "c": "orange",
+     "img": "2023/09/Short-Skins-10.webp"
+    },
+    {
+     "c": "red",
+     "img": "2023/09/Short-Skins-12.webp"
+    },
+    {
+     "c": "pink",
+     "img": "2023/09/Short-Skins-2.webp"
+    },
+    {
+     "c": "purple",
+     "img": "2023/09/Short-Skins-11.webp"
+    },
+    {
+     "c": "maroon",
+     "img": "2023/09/Short-Skins-8.webp"
+    }
+   ]
+  },
+  {
+   "id": "three-quarter-skins",
+   "cat": "skins",
+   "name": "3/4 Skins",
+   "kicker": "Below-the-knee cut",
+   "price": 449,
+   "kidsPrice": 400,
+   "blurb": "A below-the-knee cut for the perfect balance of coverage and flexibility. Premium stretch fabric moves effortlessly with your body while moisture-wicking tech keeps you cool, dry and locked in.",
+   "features": [
+    "Performance-fit ¾ length design",
+    "Flexible stretch fabric for total freedom",
+    "Moisture-wicking for cool, dry comfort",
+    "Shields skin from harsh elements"
+   ],
+   "fit": "Junior 5–6 to 13–15, adult S–L",
+   "sign": "Built to perform. Made to last.",
+   "sizes": [
+    "5-6",
+    "7-9",
+    "10-12",
+    "13-15",
+    "S",
+    "M",
+    "L"
+   ],
+   "kidsSizes": [
+    "5-6",
+    "7-9"
+   ],
+   "variants": [
+    {
+     "c": "black",
+     "img": "2023/09/34-Tights.webp"
+    },
+    {
+     "c": "grey",
+     "img": "2026/02/3-quarters-grey-front.png"
+    }
+   ]
+  },
+  {
+   "id": "long-skins",
+   "cat": "skins",
+   "name": "Long Skins",
+   "kicker": "Full-length coverage",
+   "price": 495,
+   "kidsPrice": 450,
+   "blurb": "Full-length coverage in lightweight, stretchable fabric that moves as hard as you do. They wick away sweat, breathe easy and keep you cool and dry — no matter the grind.",
+   "features": [
+    "Full-length fit for complete coverage",
+    "Flexible stretch fabric for zero-restriction movement",
+    "Breathable and moisture-wicking for lasting comfort",
+    "Ideal for all-weather training"
+   ],
+   "fit": "Junior 5–6 to 13–15, adult XS–XL",
+   "sign": "Train harder. Stay fresher. Feel better.",
+   "sizes": [
+    "5-6",
+    "7-9",
+    "10-12",
+    "13-15",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "kidsSizes": [
+    "5-6",
+    "7-9"
+   ],
+   "variants": [
+    {
+     "c": "black",
+     "img": "2023/09/Long-Tights-1.webp"
+    },
+    {
+     "c": "grey",
+     "img": "2023/09/Long-Tights-2.webp"
+    },
+    {
+     "c": "blue",
+     "img": "2026/02/longs-blue-front.png"
+    },
+    {
+     "c": "red",
+     "img": "2023/09/Long-Tights-4.webp"
+    },
+    {
+     "c": "white",
+     "img": "2023/09/Long-Tights-5.webp"
+    },
+    {
+     "c": "navy",
+     "img": "2023/09/Long-Tights-3.webp",
+     "out": true
+    }
+   ]
+  },
+  {
+   "id": "anti-sweat-cap",
+   "cat": "headwear",
+   "name": "Anti-Sweat Sports Cap",
+   "kicker": "Train harder, stay cooler",
+   "price": 349,
+   "badge": "New",
+   "blurb": "Moisture-wicking fabric and a breathable design fight sweat build-up, while the curved visor blocks glare and sharpens visibility. Unisex.",
+   "features": [
+    "Moisture-wicking fabric keeps sweat at bay",
+    "Lightweight and breathable for max comfort",
+    "Adjustable back strap for a secure fit",
+    "Curved visor for sun protection",
+    "Unisex design"
+   ],
+   "fit": "One size, adjustable strap",
+   "sign": "Focused. Fresh. Whatever the workout.",
+   "variants": [
+    {
+     "c": "black-white",
+     "img": "2025/11/Anti-Sweat-Sports-Cap-Black_White.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Cap-Black_White-2.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Black_White-3.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Black_White-4.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Strap.webp"
+     ],
+     "out": false
+    },
+    {
+     "c": "black-lime",
+     "img": "2025/11/Anti-Sweat-Sports-Cap-Black_Lime.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Cap-Black_Lime-2.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Black_Lime-3.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Black_Lime-4.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Strap.webp"
+     ],
+     "out": true
+    },
+    {
+     "c": "black-pink",
+     "img": "2025/11/Anti-Sweat-Sports-Cap-Black_Pink.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Cap-Black_Pink-2.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Black_Pink-3.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Black_Pink-4.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Strap.webp"
+     ],
+     "out": false
+    },
+    {
+     "c": "white-black",
+     "img": "2025/11/Anti-Sweat-Sports-Cap-White_Black.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Cap-White_Black-2.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-White_Black-3.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-White_Black-4.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Strap.webp"
+     ],
+     "out": true
+    },
+    {
+     "c": "navy-white",
+     "img": "2025/11/Anti-Sweat-Sports-Cap-Navy_White.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Cap-Navy_White-2.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Navy_White-3.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Navy_White-4.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Strap.webp"
+     ],
+     "out": false
+    },
+    {
+     "c": "pink-white",
+     "img": "2025/11/Anti-Sweat-Sports-Cap-Pink_White.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Cap-Pink_White-2.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Pink_White-3.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Pink_White-4.webp",
+      "2025/11/Anti-Sweat-Sports-Cap-Strap.webp"
+     ],
+     "out": false
+    }
+   ]
+  },
+  {
+   "id": "anti-sweat-visor",
+   "cat": "headwear",
+   "name": "Anti-Sweat Sports Visor",
+   "kicker": "Open-top airflow",
+   "price": 349,
+   "badge": "New",
+   "blurb": "An open-top design boosts airflow while the inner sweatband keeps moisture away from your eyes. Unisex.",
+   "features": [
+    "Moisture-wicking inner band absorbs sweat",
+    "Open top for superior ventilation",
+    "Adjustable strap ensures a secure fit",
+    "Lightweight and flexible design"
+   ],
+   "fit": "One size, adjustable strap",
+   "sign": "Train in total comfort.",
+   "variants": [
+    {
+     "c": "black-white",
+     "img": "2025/11/Anti-Sweat-Sports-Visor-Black_White.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Visor-Black_White-2.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Black_White-3.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Black_White-4.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Strap.webp"
+     ],
+     "out": false
+    },
+    {
+     "c": "black-lime",
+     "img": "2025/11/Anti-Sweat-Sports-Visor-Black_Lime.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Visor-Black_Lime-2.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Black_Lime-3.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Black_Lime-4.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Strap.webp"
+     ],
+     "out": false
+    },
+    {
+     "c": "black-pink",
+     "img": "2025/11/Anti-Sweat-Sports-Visor-Black_Pink.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Visor-Black_Pink-2.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Black_Pink-3.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Black_Pink-4.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Strap.webp"
+     ],
+     "out": true
+    },
+    {
+     "c": "white-black",
+     "img": "2025/11/Anti-Sweat-Sports-Visor-White_Black.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Visor-White_Black-2.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-White_Black-3.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-White_Black-4.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Strap.webp"
+     ],
+     "out": false
+    },
+    {
+     "c": "navy-white",
+     "img": "2025/11/Anti-Sweat-Sports-Visor-Navy_White.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Visor-Navy_White-2.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Navy_White-3.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Navy_White-4.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Strap.webp"
+     ],
+     "out": false
+    },
+    {
+     "c": "pink-white",
+     "img": "2025/11/Anti-Sweat-Sports-Visor-Pink_White.webp",
+     "gal": [
+      "2025/11/Anti-Sweat-Sports-Visor-Pink_White-2.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Pink_White-3.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Pink_White-4.webp",
+      "2025/11/Anti-Sweat-Sports-Visor-Strap.webp"
+     ],
+     "out": true
+    }
+   ]
+  },
+  {
+   "id": "quick-dry-sweat-towel",
+   "cat": "towels",
+   "name": "Quick Dry Sweat Towel",
+   "kicker": "Built to keep you dry",
+   "price": 199,
+   "badge": "New",
+   "blurb": "Designed for game days, training days and everything in between. Ultra-absorbent, fast-drying and easy to pack — the towel you’ll reach for every session.",
+   "features": [
+    "Ultra-absorbent fabric dries you off fast",
+    "Quick-dry technology for that fresh-towel feeling",
+    "Lightweight and durable for daily training or travel",
+    "Elastic band for compact, easy carry",
+    "Soft on skin, tough enough for repeated use"
+   ],
+   "fit": "One size",
+   "sign": "Ideal for any activity.",
+   "variants": [
+    {
+     "c": "black",
+     "img": "2026/02/sweat-towel-black-flow-1024x1024.png",
+     "gal": [
+      "2026/02/Sweat-towel-black-front-1024x1024.png"
+     ]
+    },
+    {
+     "c": "pink",
+     "img": "2026/02/sweat-towel-pink-flow-1024x1024.png"
+    }
+   ]
+  },
+  {
+   "id": "doubles-combo",
+   "cat": "combos",
+   "name": "Doubles Combo",
+   "kicker": "2 pairs of calf grip socks",
+   "price": 419,
+   "was": 498,
+   "pairs": 2,
+   "blurb": "Two pairs of SA’s No.1 grip sock. Calf-length, with strategically placed rubber nodes for maximum grip and unmatched stability during quick movements.",
+   "features": [
+    "2 pairs of Kupe anti-slip calf grip socks",
+    "Pick any of the 14 colours",
+    "Fits UK4–UK12"
+   ],
+   "fit": "One size (UK4–UK12)",
+   "sign": "Gear up. Push forward.",
+   "variants": [
+    {
+     "c": "black",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "white",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "grey",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "navy",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "blue",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "light-blue",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "green",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "lime",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "yellow",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "orange",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "red",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "pink",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "purple",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    },
+    {
+     "c": "maroon",
+     "img": "2026/08/Doubles-Combo.jpeg"
+    }
+   ],
+   "sameImage": true
+  },
+  {
+   "id": "relay-combo",
+   "cat": "combos",
+   "name": "Relay Combo",
+   "kicker": "4 pairs of calf grip socks",
+   "price": 749,
+   "was": 996,
+   "pairs": 4,
+   "badge": "Most popular",
+   "blurb": "Four pairs of SA’s No.1 grip sock — enough to rotate through a full week of training without doing laundry mid-week.",
+   "features": [
+    "4 pairs of Kupe anti-slip calf grip socks",
+    "Pick any of the 14 colours",
+    "Fits UK4–UK12"
+   ],
+   "fit": "One size (UK4–UK12)",
+   "sign": "Gear up. Push forward.",
+   "variants": [
+    {
+     "c": "black",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "white",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "grey",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "navy",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "blue",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "light-blue",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "green",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "lime",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "yellow",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "orange",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "red",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "pink",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "purple",
+     "img": "2026/08/Relay-Combo.jpeg"
+    },
+    {
+     "c": "maroon",
+     "img": "2026/08/Relay-Combo.jpeg"
+    }
+   ],
+   "sameImage": true
+  },
+  {
+   "id": "team-combo",
+   "cat": "combos",
+   "name": "Team Combo",
+   "kicker": "11 pairs of calf grip socks",
+   "price": 1979,
+   "was": 2739,
+   "pairs": 11,
+   "blurb": "Eleven pairs — kit out the whole starting line-up in one go.",
+   "features": [
+    "11 pairs of Kupe anti-slip calf grip socks",
+    "Pick any of the 14 colours",
+    "Fits UK4–UK12"
+   ],
+   "fit": "One size (UK4–UK12)",
+   "sign": "One team. One grip.",
+   "variants": [
+    {
+     "c": "black",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "white",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "grey",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "navy",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "blue",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "light-blue",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "green",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "lime",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "yellow",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "orange",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "red",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "pink",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "purple",
+     "img": "2026/08/Team-Combo.jpeg"
+    },
+    {
+     "c": "maroon",
+     "img": "2026/08/Team-Combo.jpeg"
+    }
+   ],
+   "sameImage": true
+  },
+  {
+   "id": "mix-match-combo",
+   "cat": "combos",
+   "name": "Mix & Match Combo",
+   "kicker": "1 top + 1 shorts + 1 pair of socks",
+   "price": 999,
+   "was": 1139,
+   "blurb": "Choose any long sleeve skin, any short skin and any pair of calf grip socks — a powerhouse trio for comfort, support and performance.",
+   "features": [
+    "1 × Long Sleeve Skins — 14 colours, XXS–XXL",
+    "1 × Short Skins — 14 colours, XXS–XXL",
+    "1 × pair of calf grip socks — 14 colours"
+   ],
+   "fit": "Choose a size for each piece",
+   "sign": "Your kit. Your colours.",
+   "variants": [
+    {
+     "c": "multi",
+     "img": "2025/03/Kupe-Active-Combo.webp"
+    }
+   ],
+   "selects": [
+    {
+     "id": "top-colour",
+     "label": "Top colour",
+     "values": [
+      "Black",
+      "White",
+      "Grey",
+      "Navy Blue",
+      "Blue",
+      "Light Blue",
+      "Green",
+      "Lime",
+      "Yellow",
+      "Orange",
+      "Red",
+      "Pink",
+      "Purple",
+      "Maroon"
+     ]
+    },
+    {
+     "id": "top-size",
+     "label": "Top size",
+     "values": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    },
+    {
+     "id": "shorts-colour",
+     "label": "Shorts colour",
+     "values": [
+      "Black",
+      "White",
+      "Grey",
+      "Navy Blue",
+      "Blue",
+      "Light Blue",
+      "Green",
+      "Lime",
+      "Yellow",
+      "Orange",
+      "Red",
+      "Pink",
+      "Purple",
+      "Maroon"
+     ]
+    },
+    {
+     "id": "shorts-size",
+     "label": "Shorts size",
+     "values": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    },
+    {
+     "id": "socks-colour",
+     "label": "Sock colour",
+     "values": [
+      "Black",
+      "White",
+      "Grey",
+      "Navy Blue",
+      "Blue",
+      "Light Blue",
+      "Green",
+      "Lime",
+      "Yellow",
+      "Orange",
+      "Red",
+      "Pink",
+      "Purple",
+      "Maroon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colour-kit-combo",
+   "cat": "combos",
+   "name": "Full Kit Combo",
+   "kicker": "Matching top, shorts and socks",
+   "price": 899,
+   "was": 1139,
+   "blurb": "A matching long sleeve skin, short skin and pair of calf grip socks in one colour. The complete Kupe kit at the best price per piece.",
+   "features": [
+    "1 × Long Sleeve Skins",
+    "1 × Short Skins",
+    "1 × pair of calf grip socks",
+    "All three in your chosen colour"
+   ],
+   "fit": "Choose a size for the top and the shorts",
+   "sign": "Head to toe. One colour.",
+   "variants": [
+    {
+     "c": "navy",
+     "img": "2026/10/Navy-Full-set-combo-768x768.png"
+    },
+    {
+     "c": "pink",
+     "img": "2026/10/Pink-Full-set-combo-768x768.png"
+    },
+    {
+     "c": "light-blue",
+     "img": "2026/10/Light-Blue-Full-set-combo-768x768.png"
+    },
+    {
+     "c": "maroon",
+     "img": "2025/04/maroon-combo-latest-768x768.png"
+    }
+   ],
+   "selects": [
+    {
+     "id": "top-size",
+     "label": "Top size",
+     "values": [
+      "5-6",
+      "7-9",
+      "10-12",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    },
+    {
+     "id": "shorts-size",
+     "label": "Shorts size",
+     "values": [
+      "10-12",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "secret-combo",
+   "cat": "combos",
+   "name": "Secret Sock Combo",
+   "kicker": "3 pairs of secret grip socks",
+   "price": 599,
+   "was": 747,
+   "pairs": 3,
+   "blurb": "Three pairs of the low-cut secret grip sock — hidden below the shoe line, locked in on every step.",
+   "features": [
+    "3 pairs of secret grip socks",
+    "One colour per combo",
+    "One size fits most (UK4–UK12)"
+   ],
+   "fit": "One size fits most (UK4–UK12)",
+   "sign": "Low-key look. High-impact performance.",
+   "variants": [
+    {
+     "c": "black",
+     "img": "2025/10/11-768x768.png"
+    },
+    {
+     "c": "white",
+     "img": "2025/10/10-768x768.png"
+    }
+   ]
+  }
+ ]
+}

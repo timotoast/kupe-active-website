@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account — Kupe Active</title>
+  <meta name="description" content="Sign in to your Kupe Active account to track orders, save your details and check out faster.">
+  <meta name="theme-color" content="#0A0A0B">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var f=JSON.parse(localStorage.getItem('kupe.fire'));if(f&&f.accent){var s=document.documentElement.style;s.setProperty('--fire',f.accent);s.setProperty('--tint',f.tint)}}catch(e){}</script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="account">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="wrap page-head">
+      <p class="eyebrow">My account</p>
+      <h1 class="display h1">Welcome back.</h1>
+      <p class="lede">Sign in to track your orders, save your address and check out faster.</p>
+    </div>
+
+    <section class="section section--bone section--tight" aria-label="Sign in or create an account">
+      <div class="wrap account">
+        <form class="form" data-form data-demo="At launch this signs you in to your Kupe Active account on the store." novalidate>
+          <h2 class="h3">Sign in</h2>
+          <div class="form__summary" data-summary hidden role="alert"></div>
+          <div class="field"><label for="a-email">Email address</label><input id="a-email" name="email" type="email" required autocomplete="username" inputmode="email" data-label="your email address"></div>
+          <div class="field"><label for="a-pass">Password</label><input id="a-pass" name="password" type="password" required autocomplete="current-password" data-label="your password"></div>
+          <button class="btn btn--ink" type="submit" style="justify-self:start">Sign in <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="hint">Forgot your password? You can reset it from the sign-in screen.</p>
+          <div class="form__ok" data-ok hidden></div>
+        </form>
+
+        <form class="form" data-form data-demo="At launch this creates your Kupe Active account and emails you a link to set a password." novalidate>
+          <h2 class="h3">New to Kupe?</h2>
+          <p class="hint">Create an account with just your email. We’ll send you a link to set your password.</p>
+          <div class="form__summary" data-summary hidden role="alert"></div>
+          <div class="field"><label for="r-email">Email address</label><input id="r-email" name="email" type="email" required autocomplete="email" inputmode="email" data-label="your email address"></div>
+          <button class="btn btn--ghost" type="submit" style="justify-self:start">Create account</button>
+          <ul class="ticks account__perks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Track every order in one place</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Faster checkout with saved details</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>First to hear about sales</span></li>
+          </ul>
+          <div class="form__ok" data-ok hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

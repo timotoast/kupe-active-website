@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find a store — Kupe Active</title>
+  <meta name="description" content="Find a store that sells Kupe Active near you: padel clubs, pro shops, physios and sports stores across South Africa. Search by club or suburb.">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var f=JSON.parse(localStorage.getItem('kupe.fire'));if(f&&f.accent){var s=document.documentElement.style;s.setProperty('--fire',f.accent);s.setProperty('--tint',f.tint)}}catch(e){}</script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/stockists.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="stockists">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="wrap page-head">
+      <p class="eyebrow">Find a store</p>
+      <h1 class="display h1 lines"><span class="line"><span>Find Kupe</span></span><span class="line" style="--i:1"><span class="fire">near you.</span></span></h1>
+      <p class="lede reveal">Search by club, store or suburb, then tap for directions.</p>
+    </div>
+
+    <section class="wrap" aria-label="Store finder" style="padding-bottom:var(--section)">
+      <div class="stock-tools">
+        <div class="stock-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+          <label class="sr" for="stock-q">Search stores by name or area</label>
+          <input id="stock-q" type="search" placeholder="Club, store or suburb…" autocomplete="off" enterkeyhint="search" data-stock-q>
+        </div>
+        <div class="chips on-dark" role="group" aria-label="Popular searches">
+          <button class="chip" type="button" data-stock-quick="Africa Padel"><span>Africa Padel</span></button>
+          <button class="chip" type="button" data-stock-quick="Virgin Active"><span>Virgin Active</span></button>
+          <button class="chip" type="button" data-stock-quick="Cricket Company"><span>The Cricket Company</span></button>
+          <button class="chip" type="button" data-stock-quick="Sandton"><span>Sandton</span></button>
+          <button class="chip" type="button" data-stock-quick="Centurion"><span>Centurion</span></button>
+          <button class="chip" type="button" data-stock-quick="Stellenbosch"><span>Stellenbosch</span></button>
+        </div>
+        <p class="shop-count" data-stock-count aria-live="polite"></p>
+      </div>
+      <ul class="stock-list" data-stockists></ul>
+    </section>
+
+    <section class="split" aria-label="Become a stockist">
+      <div class="split__cell split__cell--fire" style="min-height:clamp(300px,34vw,460px)">
+        <p class="eyebrow">Wholesale</p>
+        <div style="display:grid;gap:20px;justify-items:start">
+          <h2 class="display h2">Want to be on this list?</h2>
+          <p>Apply in two minutes. Our team replies within 24–48 hours on weekdays.</p>
+          <a class="btn btn--ink" href="reseller.html">Become a reseller <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="split__cell" style="min-height:clamp(300px,34vw,460px)">
+        <img src="assets/img/2024/12/Our-Stockists-Kupe-Active.webp" alt="" loading="lazy">
+        <p class="eyebrow" style="color:var(--text)">No store nearby?</p>
+        <div style="display:grid;gap:20px;justify-items:start">
+          <h2 class="display h2">We deliver.</h2>
+          <p>Free shipping on South African orders over R799.</p>
+          <a class="btn btn--fire" href="shop.html">Shop online <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
